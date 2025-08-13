@@ -1,0 +1,8 @@
+﻿.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.vscode/
+.DS_Store
+data/*.zip
+data/*.7z
+data/*.rar
